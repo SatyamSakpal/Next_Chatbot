@@ -1,0 +1,10 @@
+{
+  "editor.fontSize": 13,
+  "VsCodeTaskButtons.showCounter": false,
+  "VsCodeTaskButtons.tasks": [
+    {
+      "label": "🔺 Next",
+      "task": "Next.js: run"
+    }
+  ]
+}
